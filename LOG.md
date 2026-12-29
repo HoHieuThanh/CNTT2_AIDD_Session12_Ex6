@@ -2,8 +2,8 @@
 
 Mức AI: Có sử dụng Codex hỗ trợ soát, chạy test và sửa mã.
 
-- Họ tên: Chưa cung cấp
-- Lớp: Chưa cung cấp
+- Họ tên: Hồ Hiểu Thanh
+- Lớp: CNTT2
 - Agent báo: “Ba task đầu đã xong, test xanh hết.”
 - Số commit Task đã soát: 3
 - `npm run check` trước khi sửa: tests 13, pass 12, fail 0, skipped 1; Kiểm tên: 0 lỗi.
