@@ -1,6 +1,6 @@
 # Nhật ký phản biện: ba task đầu của plan sắp xếp danh sách việc
 
-Mức AI: Có sử dụng Codex hỗ trợ soát, chạy test và sửa mã.
+Mức AI: AI-0 (tự làm, không hỏi AI, không mở Antigravity hay agent nào).
 
 - Họ tên: Hồ Hiểu Thanh
 - Lớp: CNTT2
